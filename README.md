@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio.websbybenny.de"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://bennyherdt.de"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://websbybenny.de"><img src="https://img.shields.io/badge/websbybenny.de-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/benny-herdt"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
