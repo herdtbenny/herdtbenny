@@ -45,13 +45,13 @@ const benny = {
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://xg-lab.websbybenny.de"><img src="assets/projects/xglab.jpg" /></a>
-<b>⚽ <a href="https://github.com/herdtbenny/xg-lab">xG Lab</a></b> – interactive expected-goals model: place shots, get live goal probabilities and the "deserved" result. <a href="https://xg-lab.websbybenny.de">Try it live →</a><br/>
+<a href="https://xglab.bennyherdt.de"><img src="assets/projects/xglab.jpg" /></a>
+<b>⚽ <a href="https://github.com/herdtbenny/xg-lab">xG Lab</a></b> – interactive expected-goals model: place shots, get live goal probabilities and the "deserved" result. <a href="https://xglab.bennyherdt.de">Try it live →</a><br/>
 <sub>Logistic Regression · React · Vite · SVG</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://sport-scorings.websbybenny.de"><img src="assets/projects/sportscorings.jpg" /></a>
-<b>📊 <a href="https://github.com/herdtbenny/sport-scorings">Sport Scorings</a></b> – live tables, matchdays, top scorers and team search for Bundesliga, Premier League and more, straight from the OpenLigaDB API. <a href="https://sport-scorings.websbybenny.de">Try it live →</a><br/>
+<a href="https://sportscorings.bennyherdt.de"><img src="assets/projects/sportscorings.jpg" /></a>
+<b>📊 <a href="https://github.com/herdtbenny/sport-scorings">Sport Scorings</a></b> – live tables, matchdays, top scorers and team search for Bundesliga, Premier League and more, straight from the OpenLigaDB API. <a href="https://sportscorings.bennyherdt.de">Try it live →</a><br/>
 <sub>React · Vite · REST APIs</sub>
 </td>
 </tr>
