@@ -69,19 +69,19 @@ const benny = {
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://portfolio.websbybenny.de/finanzboard"><img src="assets/projects/finanzboard.jpg" /></a>
-<b>💶 <a href="https://github.com/herdtbenny/finanzboard">Finanzboard</a></b> – mobile household-budget PWA: accounts, standing orders and receipt scanning with in-browser OCR, no bank connection. <a href="https://portfolio.websbybenny.de/finanzboard">Case study →</a><br/>
+<a href="https://bennyherdt.de/finanzboard"><img src="assets/projects/finanzboard.jpg" /></a>
+<b>💶 <a href="https://github.com/herdtbenny/finanzboard">Finanzboard</a></b> – mobile household-budget PWA: accounts, standing orders and receipt scanning with in-browser OCR, no bank connection. <a href="https://bennyherdt.de/finanzboard">Case study →</a><br/>
 <sub>React · Vite · Supabase · Tesseract.js · PWA</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://websbybenny.de"><img src="assets/projects/websbybenny.jpg" /></a>
-<b>🌐 <a href="https://websbybenny.de">Webs by Benny</a></b> – my web agency for local businesses, with an automated analyse → demo → deploy pipeline.<br/>
+<b>🌐 <a href="https://websbybenny.de">Websbybenny</a></b> – my web agency for local businesses, with an automated analyse → demo → deploy pipeline.<br/>
 <sub>React · Tailwind · Vercel · Cloudflare · Claude Code</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><a href="https://portfolio.websbybenny.de"><img src="https://img.shields.io/badge/All%20projects%20→-portfolio.websbybenny.de-22c55e?style=for-the-badge" /></a></p>
+<p align="center"><a href="https://bennyherdt.de"><img src="https://img.shields.io/badge/All%20projects%20→-bennyherdt.de-22c55e?style=for-the-badge" /></a></p>
 
 ---
 
